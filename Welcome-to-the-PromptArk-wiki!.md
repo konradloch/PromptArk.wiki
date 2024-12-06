@@ -1,5 +1,3 @@
-# Welcome to the PromptArk wiki!
-
 Build, store, analyze and get feedbacks of your LLM prompts and outputs used in your services. Just a tool for prompt engineering in sofware engineering.
 
 ## Main ideas
