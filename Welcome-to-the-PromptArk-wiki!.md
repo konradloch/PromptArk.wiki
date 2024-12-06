@@ -19,6 +19,13 @@ In addition, PromptArk offers a module supporting A/B testing, which allows you 
 Below are described the modules and their functionalities.
 
 ### Publisher
+Publisher is a module in which we can manage prompts that have been made public with a given version.
+
+Here we can create A/B tests for two structurally identical prompts. The prompts must be made public with different versions and the name and number of prompts in the two versions must be identical.
+
+Another functionality is DevMode. It allows us to actively work on prompts. By enabling DevMode, the publicized prompt does not return prompts that were active when published, but returns prompts that are ACTUALLY active.
+
+The last feature is Disabled mode. It causes the return object (in the API) to return a “disabled” variable equal to true. This can be helpful when you want to disable or bypass the execution of a prompt in your development logic. 
 
 ### Group
 
