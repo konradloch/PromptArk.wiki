@@ -27,10 +27,32 @@ Another functionality is DevMode. It allows us to actively work on prompts. By e
 
 The last feature is Disabled mode. It causes the return object (in the API) to return a “disabled” variable equal to true. This can be helpful when you want to disable or bypass the execution of a prompt in your development logic. 
 
+### Statistics
+Basic statistics related with API usage.
+
+Currently statistics are part of Publisher module.
+
 ### Group
+A group represents a group of prompts that are performed together to produce some final result.
+
+After creating the group and entering it, we move to the Prompt Flow Creator.
+
+### Prompt Flow Creator
+
+Prompt flow creator is a module in which we can design the flow of prompts that are to be executed to achieve some specific result.  For example: the first prompt result generates some categories, the next prompt result for each category returns some general data, at the very end there is a prompt that serves to collect all outputs and returns some given result.
 
 ### Prompt Creator
 
+Prompt creator is used to build prompts. Creator is divided into different modules. These are the modules that are recommended in the best practices for building prompts. Next to each module is a tool tip that describes the best practices. 
+
 ### Analyzer
 
+Analyzer is a module into which we can save the results of the results of the executed prompts. Rows in the table are grouped by correlation id.
+
+In the entries you can also send the execution status of individual prompts. On this basis, poor quality prompts can be found. In the future this will be combined with the notification module. 
+
+In prompt results, you can find thumbs up and thumbs down. Each click in thumb results in an entry in the Feedback module. The clicks are unlimited.
+
 ### Feedback
+
+Entries in feedback are grouped by group name and by publication version. Each entry contains two separate pieces of information. The first is the feedback related to the final output of the group.  The second information is the sum of collected feedback from each prompt. Information for each prompt is visible after expanding the row. 
