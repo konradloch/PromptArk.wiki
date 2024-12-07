@@ -52,11 +52,12 @@ Prompt flow creator is a module in which we can design the flow of prompts that 
 Prompt creator is used to build prompts. Creator is divided into different modules. These are the modules that are recommended in the best practices for building prompts. Next to each module is a tool tip that describes the best practices. 
 
 ### Analyzer
-![image](https://github.com/user-attachments/assets/a68313c5-df0c-4672-aee9-16c399fdc35e)
+
+![image](https://github.com/user-attachments/assets/fb6eb5d8-dd6a-4476-bb43-b03b49334656)
 
 Analyzer is a module into which we can save the results of the results of the executed prompts. Rows in the table are grouped by correlation id.
 
-In the entries you can also send the execution status of individual prompts. On this basis, poor quality prompts can be found. In the future this will be combined with the notification module. 
+In the entries you can also send the execution status of individual prompts. On this basis, poor quality or unable to parse prompts can be found. In the future this will be combined with the notification module. 
 
 In prompt results, you can find thumbs up and thumbs down. Each click in thumb results in an entry in the Feedback module. The clicks are unlimited.
 
